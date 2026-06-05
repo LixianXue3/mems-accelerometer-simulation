@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Data files (large)
+data/*.csv
+data/*.npy
+*.csv
+
+# Figures (generated)
+figures/*.png
+figures/*.jpg
+figures_web/
+
+# Word documents
+*.docx
+*.pdf
+
+# Jupyter
+.ipynb_checkpoints
