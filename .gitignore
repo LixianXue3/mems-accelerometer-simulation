@@ -22,9 +22,9 @@ Desktop.ini
 .DS_Store
 
 # Data files (large)
-data/*.csv
-data/*.npy
-*.csv
+# data/*.csv  # 保留实验数据CSV
+# data/*.npy
+# *.csv        # 取消全局忽略，实验数据需要提交
 
 # Figures (generated)
 figures/*.png
